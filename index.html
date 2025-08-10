@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday จ๋า 🎂</title>
+<!-- Link to external stylesheet -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Mini Game 1: Lucky Number Guess -->
+    <div id="game1" class="card">
+        <h2>Mini Game 1: ทายเลขนำโชค 🔢</h2>
+        <input type="number" id="guess" placeholder="ใส่เลขที่จ๋าชอบ">
+        <button class="game-btn" onclick="playGuess()">ทาย!</button>
+        <div class="result" id="guessResult"></div>
+    </div>
+
+    <!-- Mini Game 2: Memory Match -->
+    <div id="game2" class="card" style="display:none;">
+        <h2>Mini Game 2: Memory Match 🧠</h2>
+        <p>จับคู่การ์ดให้ถูก!</p>
+        <div id="memoryGame" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;"></div>
+        <div class="result" id="memoryResult"></div>
+        <button class="game-btn" onclick="startMemory()">เริ่มเกม</button>
+    </div>
+
+    <!-- Mini Game 3: Find the Wishing Star -->
+    <div id="game3" class="card" style="display:none;">
+        <h2>Mini Game 3: ค้นหาดาวอธิษฐาน 🌟</h2>
+        <p>มีกล่องของขวัญอยู่หลายใบ กล่องหนึ่งมีดาวนำโชคซ่อนอยู่! ลองกดหาดูสิ!</p>
+        <div id="wishingStarGame"></div>
+        <div class="result" id="wishingStarResult"></div>
+        <button class="game-btn" onclick="startWishingStarGame()">เริ่มเกมใหม่</button>
+    </div>
+
+    <!-- Final Greeting Section -->
+    <div id="greetingSection" class="card" style="display:none;">
+        <h1>🎉 สุขสันต์วันเกิด จ๋า 🎂</h1>
+        <p>ขอให้น้อง จ๋าาาา มีความสุขมากๆ สุขภาพแข็งแรง ประสบความสำเร็จในทุกสิ่งที่ตั้งใจ 💖</p>
+        <p>วันนี้ 11 สิงหาคม เป็นวันพิเศษของจ๋า และพี่ก็อยากให้รู้ว่ามีคนที่คิดถึง/ห่วงใยเสมอ และอยากให้จ๋ามีรอยยิ้มเสมอ ทุกๆวัน 😊</p>
+    </div>
+
+<!-- Link to external JavaScript file -->
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,136 @@
+/* General body styling */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    text-align: center;
+    background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+    color: #333;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Heading styles */
+h1 {
+    font-size: 3rem;
+    margin-top: 30px;
+}
+
+/* Paragraph styles */
+p {
+    font-size: 1.2rem;
+}
+
+/* Card container styles */
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    max-width: 500px;
+    width: 90%; /* Responsive width */
+    margin: 20px auto;
+    box-sizing: border-box; /* Include padding in element's total width and height */
+}
+
+/* Game button styles */
+.game-btn {
+    background: #ff6f91;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin: 10px;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+/* Game button hover effect */
+.game-btn:hover {
+    background: #ff467e;
+    transform: translateY(-2px);
+}
+
+/* Game button active effect */
+.game-btn:active {
+    transform: translateY(0);
+}
+
+/* Result display area styles */
+.result {
+    font-weight: bold;
+    margin-top: 10px;
+    min-height: 20px; /* Ensure space for results */
+}
+
+/* Input field styles */
+input[type="number"], input[type="text"], textarea {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    font-size: 1rem;
+    width: calc(100% - 22px); /* Full width minus padding and border */
+    margin-bottom: 10px;
+    box-sizing: border-box;
+    resize: vertical; /* Allow vertical resizing for textarea */
+}
+
+/* Memory game card specific styles */
+#memoryGame button {
+    width: 80px; /* Fixed width for memory cards */
+    height: 80px; /* Fixed height for memory cards */
+    margin: 5px;
+    font-size: 2rem;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0; /* Prevent cards from shrinking */
+}
+
+/* Wishing Star game container styles */
+#wishingStarGame {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+/* Wishing Star game button (gift box) styles */
+#wishingStarGame .game-btn {
+    width: 100px; /* Size for gift boxes */
+    height: 100px;
+    font-size: 3rem;
+    background-color: #f7b7a3; /* Softer color for boxes */
+    border: 2px solid #ff6f91;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Wishing Star game button (gift box) hover effect */
+#wishingStarGame .game-btn:hover {
+    background-color: #ff9a8c;
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 2.5rem;
+    }
+    p {
+        font-size: 1rem;
+    }
+    #memoryGame button {
+        width: 60px;
+        height: 60px;
+        font-size: 1.5rem;
+    }
+    #wishingStarGame .game-btn {
+        width: 80px;
+        height: 80px;
+        font-size: 2rem;
+    }
+}
